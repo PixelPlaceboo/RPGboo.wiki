@@ -3,7 +3,7 @@
 
 > The labyrinth is a mysterious place, full of answers for the greatest questions of human kind. 
 
-                                                          >_~noname before entering the unknown_
+>                                      _~noname before entering the unknown_
 
 ***
 
