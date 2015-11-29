@@ -19,7 +19,7 @@ problems may be not mentioned here.
 ##Goals
 
   Our goal is to create a heavy storyline based game, through this project we want to develop our skills and prepare for bigger challenges. We believe we will make this franchise great however, we got to start somewhere and it's about time.
-
+***
 
 ## Who are?
 
