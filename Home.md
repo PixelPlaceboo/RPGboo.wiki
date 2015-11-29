@@ -1,4 +1,4 @@
-**# Welcome to the RPGboo wiki!**
+#** Welcome to the RPGboo wiki!**
 ***
 
 > The labyrinth is a mystery full answers for the greatest questions of human kind. 
