@@ -1,7 +1,7 @@
 # Welcome to the RPGboo wiki!
 ***
 
-> The labyrinth is a mystery place, full answers for the greatest questions of human kind. 
+> The labyrinth is a mysterious place, full answers for the greatest questions of human kind. 
 >_noname before entering unknown_
 
 ***
